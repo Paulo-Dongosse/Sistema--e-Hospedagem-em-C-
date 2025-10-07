@@ -1,0 +1,15 @@
+C:\Users\CASA\Downloads\trilha-net-explorando-desafio\bin\Debug\net8.0\DesafioProjetoHospedagem.exe
+C:\Users\CASA\Downloads\trilha-net-explorando-desafio\bin\Debug\net8.0\DesafioProjetoHospedagem.deps.json
+C:\Users\CASA\Downloads\trilha-net-explorando-desafio\bin\Debug\net8.0\DesafioProjetoHospedagem.runtimeconfig.json
+C:\Users\CASA\Downloads\trilha-net-explorando-desafio\bin\Debug\net8.0\DesafioProjetoHospedagem.dll
+C:\Users\CASA\Downloads\trilha-net-explorando-desafio\bin\Debug\net8.0\DesafioProjetoHospedagem.pdb
+C:\Users\CASA\Downloads\trilha-net-explorando-desafio\obj\Debug\net8.0\DesafioProjetoHospedagem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\CASA\Downloads\trilha-net-explorando-desafio\obj\Debug\net8.0\DesafioProjetoHospedagem.AssemblyInfoInputs.cache
+C:\Users\CASA\Downloads\trilha-net-explorando-desafio\obj\Debug\net8.0\DesafioProjetoHospedagem.AssemblyInfo.cs
+C:\Users\CASA\Downloads\trilha-net-explorando-desafio\obj\Debug\net8.0\DesafioProjetoHospedagem.csproj.CoreCompileInputs.cache
+C:\Users\CASA\Downloads\trilha-net-explorando-desafio\obj\Debug\net8.0\DesafioProjetoHospedagem.sourcelink.json
+C:\Users\CASA\Downloads\trilha-net-explorando-desafio\obj\Debug\net8.0\DesafioProjetoHospedagem.dll
+C:\Users\CASA\Downloads\trilha-net-explorando-desafio\obj\Debug\net8.0\refint\DesafioProjetoHospedagem.dll
+C:\Users\CASA\Downloads\trilha-net-explorando-desafio\obj\Debug\net8.0\DesafioProjetoHospedagem.pdb
+C:\Users\CASA\Downloads\trilha-net-explorando-desafio\obj\Debug\net8.0\DesafioProjetoHospedagem.genruntimeconfig.cache
+C:\Users\CASA\Downloads\trilha-net-explorando-desafio\obj\Debug\net8.0\ref\DesafioProjetoHospedagem.dll
